@@ -1,0 +1,135 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* Tambahkan link gambar background kamu di sini */
+            background-image: url('latar.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Agar gambar tidak ikut tergeser saat di-scroll */
+            
+            color: #111111;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Kontainer Utama */
+        .portfolio-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5rem; 
+            width: 90%;
+            max-width: 1100px; 
+            padding: 2rem;
+        }
+
+        /* Bagian Foto */
+        .photo-box {
+            width: 380px; 
+            height: 380px;
+            flex-shrink: 0;
+            /* Bayangan kotak diberi warna krem keemasan tipis */
+            box-shadow: 15px 15px 0px #EBE3D5; 
+        }
+
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Bagian Teks */
+        .info-box {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            max-width: 500px; 
+        }
+
+        /* Tulisan Happy Birthday - Warna Soft Gold */
+        .happy-birthday {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #B5935B; /* Emas elegan */
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* Nama - Warna Deep Burgundy (Merah Anggur) */
+        .name {
+            font-family: 'Playfair Display', serif; 
+            font-size: 3.5rem;
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 0.5rem;
+            color: #6B2D37; /* Merah anggur gelap yang sangat puitis dan romantis */
+        }
+
+        /* Peran / Subjudul - Warna Emas */
+        .role {
+            font-size: 0.9rem;
+            font-style: italic;
+            font-family: 'Playfair Display', serif;
+            color: #B5935B;
+            margin-bottom: 2rem;
+            letter-spacing: 1px;
+        }
+
+        /* Bio - Warna Cokelat Hangat Gelap */
+        .bio {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #4A403E; /* Cokelat keabu-abuan agar serasi */
+            font-weight: 300;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Tautan */
+        .links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #6B2D37; /* Mengikuti warna nama */
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid #6B2D37;
+            padding-bottom: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .links a:hover {
+            color: #B5935B; /* Berubah jadi emas saat disentuh */
+            border-bottom-color: #B5935B;
+        }
+
+        /* Responsif untuk Layar Handphone */
+        @media (max-width: 900px) {
+            .portfolio-card {
+                flex-direction: column;
+                text-align: left;
+                gap: 3rem;
+                padding: 4rem 2rem;
+            }
+            .photo-box {
+                width: 300px;
+                height: 300px;
+                box-shadow: 10px 10px 0px #EBE3D5;
+            }
+            .name {
+                font-size: 2.8rem;
+            }
+        }
